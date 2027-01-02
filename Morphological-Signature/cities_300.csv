@@ -1,0 +1,301 @@
+﻿city_id,country,city,latitude,longitude,point_note,osm_id,admin_is,hdi_tier,hdi_source,hdi_unit,hdi_unit_code
+1,Chile,Antofagasta,-23.6509,-70.3975,,R1561898,city,High,national,,
+2,Chile,Arica,-18.4746,-70.2979,,R269826,city,High,national,,
+3,Chile,Concepción,-36.8201,-73.0444,,R1620105,city,High,region,Biobio Region,CHLr108
+4,Chile,La Serena,-29.9027,-71.2519,,R1588927,city,High,national,,
+5,Chile,Puerto Montt,-41.4693,-72.9424,,R1798806,city,High,national,,
+6,Chile,Rancagua,-34.1708,-70.7407,,R1662436,city,High,national,,
+7,Chile,Santiago,-33.4489,-70.6693,,R1674530,district or region,High,region,Santiago Metropolitan Region,CHLr113
+8,Chile,Talca,-35.4264,-71.6554,,R541797,city,High,national,,
+9,Chile,Temuco,-38.7359,-72.5904,,R1767300,city,High,national,,
+10,Chile,Valparaíso,-33.0472,-71.6127,,R110808,city,High,region,Valparaiso Region,CHLr105
+11,Czech Republic,Brno,49.1951,16.6068,,R438171,city,High,region,Jihovychod,CZEr106
+12,Czech Republic,Hradec Králové,50.2093,15.8327,,R439071,city,High,region,Severovychod,CZEr105
+13,Czech Republic,Liberec,50.7663,15.0543,,R439073,city,High,region,Severovychod,CZEr105
+14,Czech Republic,Olomouc,49.5938,17.2509,,R437057,city,High,region,Stredni Morava,CZEr107
+15,Czech Republic,Ostrava,49.8209,18.2625,,R437354,city,High,region,Moravskoslezsko,CZEr108
+16,Czech Republic,Pardubice,50.0343,15.7812,,R440145,city,High,region,Severovychod,CZEr105
+17,Czech Republic,Plzeň,49.7384,13.3736,,R438344,city,High,region,Jihozapad,CZEr103
+18,Czech Republic,Prague,50.0755,14.4378,,R435514,city,High,region,Praha,CZEr101
+19,Czech Republic,Zlín,49.2264,17.6671,,R440910,city,High,region,Stredni Morava,CZEr107
+20,Czech Republic,České Budějovice,48.9745,14.4743,,R437861,city,High,region,Jihozapad,CZEr103
+21,Germany,Berlin,52.52,13.405,,R62422,city,High,district,Berlin,DEU-ADM2-3_0_0-B402
+22,Germany,Cologne,50.9375,6.9603,,R62578,city,High,national,,
+23,Germany,Dortmund,51.5136,7.4653,,R1829065,city,High,district,Dortmund,DEU-ADM2-3_0_0-B371
+24,Germany,Düsseldorf,51.2277,6.7735,,R62539,city,High,district,Düsseldorf,DEU-ADM2-3_0_0-B172
+25,Germany,Essen,51.4556,7.0116,,R62713,city,High,district,Essen,DEU-ADM2-3_0_0-B313
+26,Germany,Frankfurt,50.1109,8.6821,,R62400,city,High,national,,
+27,Germany,Hamburg,53.5511,9.9937,,R62782,city,High,district,Hamburg,DEU-ADM2-3_0_0-B403
+28,Germany,Leipzig,51.3397,12.3731,,R62649,city,High,district,Leipzig,DEU-ADM2-3_0_0-B262
+29,Germany,Munich,48.1351,11.582,,R62428,city,High,district,Munich,DEU-ADM2-3_0_0-B89
+30,Germany,Stuttgart,48.7758,9.1829,,R62375,city,High,district,Stuttgart,DEU-ADM2-3_0_0-B389
+31,Italy,Bari,41.1171,16.8719,,R41038,city,High,district,Bari,ITA-ADM2-3_0_0-B72
+32,Italy,Bologna,44.4949,11.3426,,R43172,city,High,district,Bologna,ITA-ADM2-3_0_0-B37
+33,Italy,Catania,37.5079,15.083,,R39230,city,High,district,Catania,ITA-ADM2-3_0_0-B100
+34,Italy,Florence,43.7696,11.2558,,R42602,city,High,national,,
+35,Italy,Genoa,44.4056,8.9463,,R44875,city,High,national,,
+36,Italy,Milan,45.4642,9.19,,R44915,city,High,national,,
+37,Italy,Naples,40.8518,14.2681,,R40767,city,High,national,,
+38,Italy,Palermo,38.1157,13.3615,,R39513,city,High,district,Palermo,ITA-ADM2-3_0_0-B82
+39,Italy,Rome,41.9028,12.4964,,R41485,city,High,national,,
+40,Italy,Turin,45.0703,7.6869,,R43992,city,High,region,Piedmont,ITAr101
+41,Japan,Fukuoka,33.5904,130.4017,,R4008611,city,High,district,Fukuoka,JPN-ADM2-3_0_0-B736
+42,Japan,Hiroshima,34.3853,132.4553,,R4097196,city,High,district,Hiroshima,JPN-ADM2-3_0_0-B1110
+43,Japan,Kobe,34.6901,135.1955,,R900329,city,High,district,Kobe,JPN-ADM2-3_0_0-B115
+44,Japan,Kyoto,35.0116,135.7681,,R357794,city,High,district,Kyoto,JPN-ADM2-3_0_0-B12
+45,Japan,Nagoya,35.1815,136.9066,,R4576938,city,High,district,Nagoya,JPN-ADM2-3_0_0-B1472
+46,Japan,Osaka,34.6937,135.5023,,R358674,city,High,district,Osaka,JPN-ADM2-3_0_0-B36
+47,Japan,Sapporo,43.0642,141.3469,,R4085749,city,High,district,Sapporo,JPN-ADM2-3_0_0-B1020
+48,Japan,Sendai,38.2682,140.8694,,R4135014,city,High,district,Sendai,JPN-ADM2-3_0_0-B1220
+49,Japan,Tokyo,35.6762,139.6503,,R1543125,city,High,national,,
+50,Japan,Yokohama,35.4437,139.638,,R2689482,city,High,district,Yokohama,JPN-ADM2-3_0_0-B397
+51,Poland,Bydgoszcz,53.1235,18.0084,,R358688,city,High,district,Bydgoszcz,POL-ADM2-3_0_0-B371
+52,Poland,Gdańsk,54.352,18.6466,,R1553098,city,High,national,,
+53,Poland,Katowice,50.2649,19.0238,,R332321,city,High,district,Katowice,POL-ADM2-3_0_0-B122
+54,Poland,Kraków,50.0647,19.945,,R2768922,city,High,district,Krakow,POL-ADM2-3_0_0-B113
+55,Poland,Lublin,51.2465,22.5684,,R2904798,city,High,district,Lublin,POL-ADM2-3_0_0-B87
+56,Poland,Poznań,52.4064,16.9252,,R165941,city,High,national,,
+57,Poland,Szczecin,53.4285,14.5528,,R2873415,city,High,district,Szczecin,POL-ADM2-3_0_0-B333
+58,Poland,Warsaw,52.2297,21.0122,,R336075,city,High,national,,
+59,Poland,Wrocław,51.1079,17.0385,,R2805690,city,High,national,,
+60,Poland,Łódź,51.7592,19.456,,R1582777,city,High,national,,
+61,Saudi Arabia,Abha,18.2164,42.5053,,R12436473,district or region,High,district,Abha,SAU-ADM2-3_0_0-B17
+62,Saudi Arabia,Dammam,26.4207,50.0888,,R12399708,district or region,High,national,,
+63,Saudi Arabia,Jeddah,21.4858,39.1925,,R12429519,district or region,High,district,Jeddah,SAU-ADM2-3_0_0-B87
+64,Saudi Arabia,Khamis Mushait,18.3058,42.7289,,R12436486,district or region,High,national,,
+65,Saudi Arabia,Khobar,26.2172,50.1971,,R12400302,district or region,High,district,Khobar,SAU-ADM2-3_0_0-B39
+66,Saudi Arabia,Mecca,21.3891,39.8579,,R3678639,district or region,High,national,,
+67,Saudi Arabia,Medina,24.5247,39.5692,,R3679869,district or region,High,district,Medina,SAU-ADM2-3_0_0-B78
+68,Saudi Arabia,Riyadh,24.7136,46.6753,,R12423679,district or region,High,national,,
+69,Saudi Arabia,Tabuk,28.3838,36.555,,R12420159,district or region,High,district,Tabuk,SAU-ADM2-3_0_0-B61
+70,Saudi Arabia,Taif,21.2703,40.4158,,R12429515,district or region,High,district,Taif,SAU-ADM2-3_0_0-B20
+71,South Korea,Busan,35.1796,129.0756,,R2396450,city,High,region,Gyeongnam Region,KORr102
+72,South Korea,Changwon,35.2285,128.6811,,R7224484,city,High,region,Gyeongnam Region,KORr102
+73,South Korea,Daegu,35.8714,128.6014,,R2395674,city,High,region,Gyeongbuk Region,KORr103
+74,South Korea,Daejeon,36.3504,127.3845,,R2349984,city,High,region,Chungcheong Region,KORr105
+75,South Korea,Gwangju,35.1595,126.8526,,R21039457,district or region,High,region,Jeolla Region,KORr104
+76,South Korea,Incheon,37.4563,126.7052,,R2297419,city,High,region,Capital Region,KORr101
+77,South Korea,Seongnam,37.4449,127.1388,,R2409180,city,High,region,Capital Region,KORr101
+78,South Korea,Seoul,37.5665,126.978,,R2297418,city,High,region,Capital Region,KORr101
+79,South Korea,Suwon,37.2636,127.0286,,R2409182,city,High,region,Capital Region,KORr101
+80,South Korea,Ulsan,35.5384,129.3114,,R2395867,city,High,region,Gyeongnam Region,KORr102
+81,Spain,Alicante,38.3452,-0.4815,,R1692438,district or region,High,national,,
+82,Spain,Barcelona,41.3874,2.1686,,R347950,city,High,district,Barcelona,ESP-ADM2-3_0_0-B5176
+83,Spain,Bilbao,43.263,-2.935,,R339549,city,High,district,Bilbao,ESP-ADM2-3_0_0-B7975
+84,Spain,Córdoba,37.8882,-4.7794,,R343207,city,High,district,Córdoba,ESP-ADM2-3_0_0-B511
+85,Spain,Madrid,40.4168,-3.7038,,R5326784,city,High,district,Madrid,ESP-ADM2-3_0_0-B7450
+86,Spain,Murcia,37.9922,-1.1307,,R340611,city,High,district,Murcia,ESP-ADM2-3_0_0-B7134
+87,Spain,Málaga,36.7213,-4.4214,,R340746,city,High,district,Málaga,ESP-ADM2-3_0_0-B1014
+88,Spain,Seville,37.3891,-5.9845,,R342563,city,High,national,,
+89,Spain,Valencia,39.4699,-0.3763,,R344953,city,High,district,València,ESP-ADM2-3_0_0-B6566
+90,Spain,Zaragoza,41.6488,-0.8891,,R10601135,city,High,district,Zaragoza,ESP-ADM2-3_0_0-B1902
+91,United Arab Emirates,Abu Dhabi,24.4539,54.3773,,R4479763,city,High,national,,
+92,United Arab Emirates,Ajman,25.4052,55.5136,,R3766482,district or region,High,national,,
+93,United Arab Emirates,Al Ain,24.2075,55.7447,,R3766481,district or region,High,national,,
+94,United Arab Emirates,Dibba Al-Fujairah,25.5953,56.2697,,R3766484,district or region,High,national,,
+95,United Arab Emirates,Dubai,25.2048,55.2708,,R3766483,district or region,High,national,,
+96,United Arab Emirates,Fujairah,25.1288,56.3265,,R3766484,district or region,High,national,,
+97,United Arab Emirates,Khor Fakkan,25.3377,56.342,,R12497695,city,High,national,,
+98,United Arab Emirates,Ras Al Khaimah,25.7889,55.9433,,R3766485,district or region,High,national,,
+99,United Arab Emirates,Sharjah,25.3463,55.4209,,R12905785,city,High,national,,
+100,United Arab Emirates,Umm Al Quwain,25.5647,55.5552,,R3766487,district or region,High,national,,
+101,Chad,Abéché,13.8292,20.8324,,R3106500,district or region,Low,national,,
+102,Chad,Am Timan,11.0333,20.2833,,R3106489,district or region,Low,national,,
+103,Chad,Bongor,10.2833,15.3667,,R3218251,district or region,Low,national,,
+104,Chad,Kelo,9.3083,15.8067,,R3218254,district or region,Low,national,,
+105,Chad,Koumra,8.9167,17.55,,R3218250,district or region,Low,national,,
+106,Chad,Mongo,12.1833,18.6833,,R3106508,district or region,Low,region,Guéra,TCDr103
+107,Chad,Moundou,8.5667,16.0833,,R3218248,district or region,Low,national,,
+108,Chad,N'Djamena,12.1348,15.0557,,R3718330,city,Low,district,N'Djaména,TCD-ADM2-3_0_0-B51
+109,Chad,Pala,9.3667,14.9,,R3218252,district or region,Low,national,,
+110,Chad,Sarh,9.15,18.3833,,R3218253,district or region,Low,national,,
+111,Ethiopia,Addis Ababa,9.032,38.7469,,R1707699,city,Low,national,,
+112,Ethiopia,Awasa,7.05,38.4833,,R3306775,district or region,Low,national,,
+113,Ethiopia,Bahir Dar,11.5933,37.3905,,W809136599,city,Low,national,,
+114,Ethiopia,Bishoftu,8.75,38.9833,,R1707656,district or region,Low,national,,
+115,Ethiopia,Dire Dawa,9.601,41.8661,,R1707654,city,Low,district,Dire Dawa,ETH-ADM2-3_0_0-B13
+116,Ethiopia,Gondar,12.609,37.4468,,R1707264,district or region,Low,national,,
+117,Ethiopia,Jijiga,9.35,42.8,,R1707658,district or region,Low,national,,
+118,Ethiopia,Jimma,7.6733,36.8344,,R1707656,district or region,Low,district,Jimma,ETH-ADM2-3_0_0-B30
+119,Ethiopia,Mekele,13.4967,39.4753,,R1707148,district or region,Low,national,,
+120,Ethiopia,Shashamane,7.2,38.5833,,R1707656,district or region,Low,national,,
+121,Madagascar,Ambovombe,-25.1744,46.0833,,R6951223,district or region,Low,national,,
+122,Madagascar,Antananarivo,-18.8792,47.5079,,R6951165,district or region,Low,national,,
+123,Madagascar,Antsirabe,-19.8667,47.0333,,R3204236,district or region,Low,national,,
+124,Madagascar,Antsiranana,-12.2787,49.2917,,R7742476,city,Low,national,,
+125,Madagascar,Fianarantsoa,-21.45,47.0833,,R8001662,city,Low,national,,
+126,Madagascar,Mahajanga,-15.7167,46.3167,,R6951070,district or region,Low,national,,
+127,Madagascar,Manakara,-22.1333,48.0167,,R17560688,city,Low,national,,
+128,Madagascar,Morondava,-20.2833,44.2833,,R3204234,district or region,Low,district,Morondava,MDG-ADM2-3_0_0-B107
+129,Madagascar,Toamasina,-18.1443,49.4122,,R3204237,district or region,Low,national,,
+130,Madagascar,Toliara,-23.35,43.6667,,R6951222,district or region,Low,national,,
+131,Mali,Bamako,12.6392,-8.0029,,R2105525,city,Low,district,Bamako,MLI-ADM2-3_0_0-B1
+132,Mali,Gao,16.2667,-0.05,,R3079152,district or region,Low,district,Gao,MLI-ADM2-3_0_0-B4
+133,Mali,Kati,12.7444,-8.0722,,R3083892,district or region,Low,district,Kati,MLI-ADM2-3_0_0-B20
+134,Mali,Kayes,14.4472,-11.4444,,R3083706,district or region,Low,district,Kayes,MLI-ADM2-3_0_0-B8
+135,Mali,Koutiala,12.3833,-5.4667,,R3083943,district or region,Low,district,Koutiala,MLI-ADM2-3_0_0-B42
+136,Mali,Mopti,14.4833,-4.1833,,R3084283,district or region,Low,district,Mopti,MLI-ADM2-3_0_0-B29
+137,Mali,San,13.3,-4.9,,R3085048,district or region,Low,district,San,MLI-ADM2-3_0_0-B36
+138,Mali,Segou,13.4333,-6.2667,,R3085049,district or region,Low,district,Segou,MLI-ADM2-3_0_0-B37
+139,Mali,Sikasso,11.3167,-5.6667,,R3083944,district or region,Low,district,Sikasso,MLI-ADM2-3_0_0-B43
+140,Mali,Tombouctou,16.7666,-3.0026,,R2096902,district or region,Low,district,Tombouctou,MLI-ADM2-3_0_0-B50
+141,Mozambique,Beira,-19.8436,34.8389,,R11623600,city,Low,national,,
+142,Mozambique,Chimoio,-19.1164,33.4833,,R11589176,city,Low,national,,
+143,Mozambique,Maputo,-25.9655,32.5832,,R3348644,city,Low,national,,
+144,Mozambique,Matola,-25.9622,32.4589,,R11505035,city,Low,national,,
+145,Mozambique,Nacala,-14.5428,40.6727,,R11981800,city,Low,national,,
+146,Mozambique,Nampula,-15.1165,39.2666,,R11981806,city,Low,district,Nampula,MOZ-ADM2-3_0_0-B123
+147,Mozambique,Pemba,-12.9667,40.5167,,R11976438,city,Low,district,Pemba,MOZ-ADM2-3_0_0-B133
+148,Mozambique,Quelimane,-17.8786,36.8883,,R11623587,city,Low,national,,
+149,Mozambique,Tete,-16.1564,33.5867,,R11589177,city,Low,national,,
+150,Mozambique,Xai-Xai,-25.0519,33.6442,,R11589178,city,Low,district,Xai-Xai,MOZ-ADM2-3_0_0-B141
+151,Niger,Agadez,16.9736,7.9911,,R3218798,district or region,Low,national,,
+152,Niger,Arlit,18.7369,7.3856,,R3218841,district or region,Low,district,Arlit,NER-ADM2-3_0_0-B2
+153,Niger,Diffa,13.3154,12.6113,,R3218855,district or region,Low,district,Diffa,NER-ADM2-3_0_0-B8
+154,Niger,Dosso,13.0492,3.1939,,R3219444,district or region,Low,district,Dosso,NER-ADM2-3_0_0-B16
+155,Niger,Gaya,11.8842,3.4481,,R3219445,district or region,Low,region,Dosso Region,NERr103
+156,Niger,Maradi,13.5,7.1017,,R3218803,district or region,Low,national,,
+157,Niger,Niamey,13.5127,2.1128,,R3218804,city,Low,district,Niamey,NER-ADM2-3_0_0-B64
+158,Niger,Tahoua,14.8888,5.2692,,R3219403,district or region,Low,district,Tahoua,NER-ADM2-3_0_0-B37
+159,Niger,Tillaberi,14.2111,1.4528,,R3219491,district or region,Low,district,Tillabéri,NER-ADM2-3_0_0-B52
+160,Niger,Zinder,13.8075,8.9881,,R3218807,district or region,Low,national,,
+161,Nigeria,Aba,5.1066,7.3667,,R3713501,district or region,Low,national,,
+162,Nigeria,Abuja,9.0765,7.3986,,R3717259,district or region,Low,national,,
+163,Nigeria,Benin City,6.335,5.6037,,R3717119,district or region,Low,national,,
+164,Nigeria,Ibadan,7.3775,3.947,,R3720554,district or region,Low,national,,
+165,Nigeria,Jos,9.9285,8.8921,,R3720611,district or region,Low,national,,
+166,Nigeria,Kano,12.0022,8.592,,R3710302,district or region,Low,national,,
+167,Nigeria,Lagos,6.5244,3.3792,,R3718182,district or region,Low,region,Lagos State,NGAr114
+168,Nigeria,Maiduguri,11.8333,13.15,,R3721167,district or region,Low,district,Maiduguri,NGA-ADM2-3_0_0-B139
+169,Nigeria,Port Harcourt,4.8156,7.0498,,R3720743,district or region,Low,national,,
+170,Nigeria,Zaria,11.0751,7.7154,,R3709353,district or region,Low,district,Zaria,NGA-ADM2-3_0_0-B351
+171,Pakistan,Faisalabad,31.418,73.079,,R16108315,city,Low,district,Faisalabad,PAK-ADM2-3_0_0-B79
+172,Pakistan,Gujranwala,32.1617,74.1883,,R16108369,city,Low,district,Gujranwala,PAK-ADM2-3_0_0-B80
+173,Pakistan,Islamabad,33.6844,73.0479,,R358002,city,Low,district,Islamabad,PAK-ADM2-3_0_0-B46
+174,Pakistan,Karachi,24.8607,67.0011,,R6080948,district or region,Low,national,,
+175,Pakistan,Lahore,31.5497,74.3436,,R16338526,district or region,Low,district,Lahore,PAK-ADM2-3_0_0-B88
+176,Pakistan,Multan,30.1575,71.5249,,R16117504,city,Low,district,Multan,PAK-ADM2-3_0_0-B93
+177,Pakistan,Peshawar,34.0151,71.5249,,R16487008,city,Low,district,Peshawar,PAK-ADM2-3_0_0-B65
+178,Pakistan,Quetta,30.1798,66.975,,R16636824,city,Low,district,Quetta,PAK-ADM2-3_0_0-B26
+179,Pakistan,Rawalpindi,33.5651,73.0169,,R21187806,city,Low,district,Rawalpindi,PAK-ADM2-3_0_0-B101
+180,Pakistan,Sialkot,32.4945,74.5229,,R16108432,city,Low,district,Sialkot,PAK-ADM2-3_0_0-B105
+181,Tanzania,Arusha,-3.3869,36.683,,R1243806,city,Low,district,Arusha,TZA-ADM2-3_0_0-B108
+182,Tanzania,Dar es Salaam,-6.7924,39.2083,,R7202037,city,Low,national,,
+183,Tanzania,Dodoma,-6.163,35.7516,,R1600774,city,Low,national,,
+184,Tanzania,Kigoma,-4.8767,29.6269,,R1600819,city,Low,national,,
+185,Tanzania,Mbeya,-8.9,33.45,,R13015701,city,Low,district,Mbeya,TZA-ADM2-3_0_0-B33
+186,Tanzania,Morogoro,-6.8211,37.6636,,R13015699,city,Low,district,Morogoro,TZA-ADM2-3_0_0-B146
+187,Tanzania,Moshi,-3.35,37.35,,R1243813,city,Low,district,Moshi,TZA-ADM2-3_0_0-B78
+188,Tanzania,Mwanza,-2.5164,32.9175,,R5712706,district or region,Low,region,Mwanza Region,TZAr219
+189,Tanzania,Tanga,-5.0689,39.0989,,R1600813,city,Low,national,,
+190,Tanzania,Zanzibar City,-6.1659,39.2026,,R1614023,district or region,Low,national,,
+191,Uganda,Entebbe,0.056,32.4795,,R14723820,district or region,Low,national,,
+192,Uganda,Gulu,2.7667,32.3,,R18489006,city,Low,district,GULU,UGA-ADM2-3_0_0-B115
+193,Uganda,Jinja,0.4244,33.2042,,R14705113,city,Low,district,JINJA,UGA-ADM2-3_0_0-B101
+194,Uganda,Kampala,0.3476,32.5825,,R5457274,city,Low,district,KAMPALA,UGA-ADM2-3_0_0-B99
+195,Uganda,Kasese,0.1833,30.0833,,R3501895,district or region,Low,district,KASESE,UGA-ADM2-3_0_0-B79
+196,Uganda,Lira,2.2333,32.9,,R3497128,district or region,Low,district,LIRA,UGA-ADM2-3_0_0-B42
+197,Uganda,Masaka,-0.3333,31.7333,,R14723415,city,Low,district,MASAKA,UGA-ADM2-3_0_0-B46
+198,Uganda,Mbale,1.0667,34.1667,,R14698374,city,Low,district,MBALE,UGA-ADM2-3_0_0-B49
+199,Uganda,Mbarara,-0.6167,30.65,,R14723588,city,Low,district,MBARARA,UGA-ADM2-3_0_0-B50
+200,Uganda,Mukono,0.3667,32.75,,R3501889,district or region,Low,district,MUKONO,UGA-ADM2-3_0_0-B98
+201,Bangladesh,Barisal,22.701,90.3535,,R4644905,district or region,Medium,district,Barisal,BGD-ADM2-3_0_0-B4
+202,Bangladesh,Chittagong,22.3569,91.7832,,R3824577,district or region,Medium,district,Chittagong,BGD-ADM2-3_0_0-B9
+203,Bangladesh,Comilla,23.4607,91.1809,,R3824842,district or region,Medium,district,Comilla,BGD-ADM2-3_0_0-B11
+204,Bangladesh,Dhaka,23.8103,90.4125,,R4773565,district or region,Medium,district,Dhaka,BGD-ADM2-3_0_0-B13
+205,Bangladesh,Gazipur,23.9999,90.4203,,R9514452,district or region,Medium,district,Gazipur,BGD-ADM2-3_0_0-B18
+206,Bangladesh,Khulna,22.8456,89.5403,,R14326913,district or region,Medium,district,Khulna,BGD-ADM2-3_0_0-B26
+207,Bangladesh,Mymensingh,24.7471,90.4203,,R9508253,district or region,Medium,district,Mymensingh,BGD-ADM2-3_0_0-B62
+208,Bangladesh,Rajshahi,24.3745,88.6042,,R9503379,district or region,Medium,district,Rajshahi,BGD-ADM2-3_0_0-B51
+209,Bangladesh,Rangpur,25.7439,89.2752,,R9458329,district or region,Medium,district,Rangpur,BGD-ADM2-3_0_0-B53
+210,Bangladesh,Sylhet,24.8949,91.8687,,R9514619,district or region,Medium,district,Sylhet,BGD-ADM2-3_0_0-B58
+211,Bolivia,Cochabamba,-17.3935,-66.157,,R4503297,city,Medium,national,,
+212,Bolivia,El Alto,-16.505,-68.1931,,R4499832,city,Medium,national,,
+213,Bolivia,La Paz,-16.5,-68.15,,R4499870,city,Medium,region,La Paz,BOLr102
+214,Bolivia,Montero,-17.3397,-63.2506,,R4511511,city,Medium,national,,
+215,Bolivia,Oruro,-17.9833,-67.1333,,R4494717,city,Medium,national,,
+216,Bolivia,Potosí,-19.5836,-65.7531,,R4127118,city,Medium,national,,
+217,Bolivia,Santa Cruz,-17.8146,-63.1561,,R4511527,city,Medium,region,Santa Cruz,BOLr107
+218,Bolivia,Sucre,-19.0196,-65.2619,,R4507878,city,Medium,region,Chuquisaca,BOLr103
+219,Bolivia,Tarija,-21.5355,-64.7296,,R4509727,city,Medium,national,,
+220,Bolivia,Trinidad,-14.8333,-64.9,,R4057055,city,Medium,region,Beni,BOLr108
+221,Egypt,Alexandria,31.2001,29.9187,,R3061846,district or region,Medium,region,Alexandria,EGYr102
+222,Egypt,Asyut,27.1809,31.1837,,R3726184,district or region,Medium,national,,
+223,Egypt,Cairo,30.0444,31.2357,,R4103336,district or region,Medium,national,,
+224,Egypt,Giza,30.0131,31.2089,,R3824206,district or region,Medium,district,Giza,EGY-ADM2-3_0_0-B163
+225,Egypt,Luxor,25.6872,32.6396,,R3726211,district or region,Medium,district,Luxor,EGY-ADM2-3_0_0-B203
+226,Egypt,Mansoura,31.0409,31.3785,,R4103403,district or region,Medium,national,,
+227,Egypt,Port Said,31.2653,32.3019,,R4103406,district or region,Medium,national,,
+228,Egypt,Shubra El-Kheima,30.1286,31.2422,,R4103337,district or region,Medium,national,,
+229,Egypt,Suez,29.9668,32.5498,,R3062185,district or region,Medium,district,Suez,EGY-ADM2-3_0_0-B320
+230,Egypt,Tanta,30.7865,31.0004,,R3584607,district or region,Medium,district,Tanta,EGY-ADM2-3_0_0-B334
+231,India,Ahmedabad,23.0225,72.5714,,R1953566,district or region,Medium,national,,
+232,India,Bangalore,12.9716,77.5946,,R7902476,city,Medium,district,Bangalore,IND-ADM2-3_0_0-B47
+233,India,Chennai,13.0827,80.2707,,R1766358,city,Medium,district,Chennai,IND-ADM2-3_0_0-B111
+234,India,Delhi,28.7041,77.1025,,R1942586,city,Medium,national,,
+235,India,Hyderabad,17.385,78.4867,,R7868535,city,Medium,district,Hyderabad,IND-ADM2-3_0_0-B232
+236,India,Jaipur,26.9124,75.7873,,R7923743,city,Medium,district,Jaipur,IND-ADM2-3_0_0-B240
+237,India,Kolkata,22.5726,88.3639,,R9381363,city,Medium,district,Kolkata,IND-ADM2-3_0_0-B314
+238,India,Mumbai,19.076,72.8777,,R7964375+R7964376,city,Medium,district,Mumbai,IND-ADM2-3_0_0-B382
+239,India,Pune,18.5204,73.8567,,R1986140,district or region,Medium,district,Pune,IND-ADM2-3_0_0-B452
+240,India,Surat,21.1702,72.8311,,R1952514,district or region,Medium,district,Surat,IND-ADM2-3_0_0-B555
+241,Indonesia,Bandung,-6.9175,107.6191,,R13290062,city,Medium,district,Bandung,IDN-ADM2-3_0_0-B18
+242,Indonesia,Bekasi,-6.2383,106.9756,,R14509733,city,Medium,district,Bekasi,IDN-ADM2-3_0_0-B44
+243,Indonesia,Depok,-6.4025,106.7942,,R14525364,city,Medium,national,,
+244,Indonesia,Jakarta,-6.2088,106.8456,,R6362934,city,Medium,national,,
+245,Indonesia,Makassar,-5.1477,119.4327,,R11243159,city,Medium,national,,
+246,Indonesia,Medan,3.5952,98.6722,,R8484616,city,Medium,national,,
+247,Indonesia,Palembang,-2.9761,104.7754,,R10713145,city,Medium,national,,
+248,Indonesia,Semarang,-6.9662,110.4167,,R8409116,city,Medium,district,Semarang,IDN-ADM2-3_0_0-B437
+249,Indonesia,Surabaya,-7.2575,112.7521,,R8225862,city,Medium,national,,
+250,Indonesia,Tangerang,-6.1783,106.6319,,R7641583,city,Medium,district,Tangerang,IDN-ADM2-3_0_0-B484
+251,Morocco,Agadir,30.4278,-9.5981,,R2529624,city,Medium,region,South,MARr107
+252,Morocco,Casablanca,33.5731,-7.5898,,R4072985,city,Medium,region,Centre,MARr103
+253,Morocco,Fez,34.0181,-5.0078,,R2799557,city,Medium,region,Centre north,MARr102
+254,Morocco,Kenitra,34.261,-6.5802,,R2804287,city,Medium,region,North west,MARr101
+255,Morocco,Marrakech,31.6295,-7.9811,,R2799538,city,Medium,region,Tensift,MARr106
+256,Morocco,Meknes,33.8935,-5.5473,,R2561177,city,Medium,region,Centre south,MARr105
+257,Morocco,Oujda,34.6814,-1.9086,,R6053064,city,Medium,region,Eastern,MARr104
+258,Morocco,Rabat,34.0209,-6.8416,,R2799215,city,Medium,region,North west,MARr101
+259,Morocco,Tangier,35.7595,-5.834,,R2758781,city,Medium,region,North west,MARr101
+260,Morocco,Tetouan,35.5889,-5.3626,,R2464649,city,Medium,region,North west,MARr101
+261,Nicaragua,Chinandega,12.6167,-87.1333,,R5721088,city,Medium,national,,
+262,Nicaragua,Estelí,13.0833,-86.35,,R5728609,city,Medium,national,,
+263,Nicaragua,Granada,11.9333,-85.95,,R5745675,city,Medium,region,Granada Municipality,NICr101
+264,Nicaragua,Jinotega,13.0833,-86.0,,R5748004,city,Medium,national,,
+265,Nicaragua,Juigalpa,12.1,-85.3667,,R5755628,city,Medium,national,,
+266,Nicaragua,León,12.4333,-86.8833,,R5721089,city,Medium,national,,
+267,Nicaragua,Managua,12.1364,-86.2514,,R5835475,city,Medium,national,,
+268,Nicaragua,Masaya,11.9833,-86.0833,,R5745793,city,Medium,national,,
+269,Nicaragua,Matagalpa,12.9167,-85.9167,,R5750389,city,Medium,national,,
+270,Nicaragua,Tipitapa,12.1978,-86.0972,,R5735801,city,Medium,national,,
+271,Philippines,Antipolo,14.5864,121.1755,,R18458019,city,Medium,region,IVA-CALABARZON,PHLr106
+272,Philippines,Bacolod,10.677,122.951,,R11349321,city,Medium,region,VI-Western Visayas,PHLr109
+273,Philippines,Cagayan de Oro,8.4542,124.6319,,R2387482,city,Medium,region,X-Northern Mindanao,PHLr113
+274,Philippines,Cebu City,10.3157,123.8854,,R12455830,city,Medium,region,VII-Central Visayas,PHLr110
+275,Philippines,Davao City,7.065,125.608,"corrected: 7.1907, 125.4553 lies in Calinan, about 22 km from the city centre",R3936841,city,Medium,region,XI-Davao,PHLr114
+276,Philippines,General Santos,6.1164,125.1716,,R14144757,city,Medium,region,XII-SOCCSKSARGEN,PHLr115
+277,Philippines,Iloilo City,10.7202,122.5621,,R3499101,city,Medium,region,VI-Western Visayas,PHLr109
+278,Philippines,Manila,14.5995,120.9842,,R103703,city,Medium,region,National Capital Region,PHLr101
+279,Philippines,Quezon City,14.676,121.0437,,R106569,city,Medium,region,National Capital Region,PHLr101
+280,Philippines,Zamboanga City,6.9214,122.079,,R3617877,city,Medium,region,IX-Zamboanga Peninsula,PHLr112
+281,South Africa,Bloemfontein,-29.0852,26.1596,,R593812,city,Medium,national,,
+282,South Africa,Cape Town,-33.9249,18.4241,,R79604,city,Medium,national,,
+283,South Africa,Durban,-29.8587,31.0218,,R610720,city,Medium,national,,
+284,South Africa,East London,-33.0153,27.9116,,R88195,city,Medium,national,,
+285,South Africa,Johannesburg,-26.2041,28.0473,,R594508,city,Medium,national,,
+286,South Africa,Kimberley,-28.7282,24.7499,,R86694,district or region,Medium,region,Northern Cape,ZAFr103
+287,South Africa,Nelspruit,-25.4753,30.9703,,R611620,district or region,Medium,national,,
+288,South Africa,Polokwane,-23.9045,29.4689,,R611509,district or region,Medium,national,,
+289,South Africa,Port Elizabeth,-33.9608,25.6022,,R86751,city,Medium,national,,
+290,South Africa,Pretoria,-25.7479,28.2293,,R594484,city,Medium,national,,
+291,Vietnam,Bien Hoa,10.9453,106.8226,,R1904421,district or region,Medium,district,Bien Hoa,VNM-ADM2-3_0_0-B155
+292,Vietnam,Buon Ma Thuot,12.6667,108.05,,R1884034,district or region,Medium,district,Buon Ma Thuot,VNM-ADM2-3_0_0-B224
+293,Vietnam,Can Tho,10.0452,105.7469,,R1874283,district or region,Medium,national,,
+294,Vietnam,Da Nang,16.0544,108.2022,,R1891418,district or region,Medium,national,,
+295,Vietnam,Hai Phong,20.8449,106.6881,,R1902682,district or region,Medium,national,,
+296,Vietnam,Hanoi,21.0285,105.8542,,R1903516,district or region,Medium,national,,
+297,Vietnam,Ho Chi Minh City,10.8231,106.6297,,R1973756,district or region,Medium,national,,
+298,Vietnam,Hue,16.4637,107.5909,,R1891483,district or region,Medium,district,Hue,VNM-ADM2-3_0_0-B310
+299,Vietnam,Nha Trang,12.2388,109.1967,,R1887959,district or region,Medium,district,Nha Trang,VNM-ADM2-3_0_0-B1403
+300,Vietnam,Vung Tau,10.346,107.0843,,R1973756,district or region,Medium,district,Vung Tau,VNM-ADM2-3_0_0-B1393

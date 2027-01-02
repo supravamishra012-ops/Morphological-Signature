@@ -1,0 +1,123 @@
+{
+ "T1": [
+  "variable",
+  "high HDI",
+  "medium HDI",
+  "low HDI",
+  "overall"
+ ],
+ "T2": [
+  "variable",
+  "HDI",
+  "population density",
+  "intersection density",
+  "network redundancy",
+  "dead-end ratio",
+  "average edge length"
+ ],
+ "T3": [
+  "metric",
+  "source",
+  "df",
+  "F",
+  "p",
+  "eta2",
+  "F clustered",
+  "p clustered"
+ ],
+ "T4": [
+  "country",
+  "intersection density, mean",
+  "intersection density, SD",
+  "intersection density, CV",
+  "network redundancy, mean",
+  "network redundancy, SD",
+  "network redundancy, CV",
+  "dead-end ratio, mean",
+  "dead-end ratio, SD",
+  "dead-end ratio, CV",
+  "average edge length, mean",
+  "average edge length, SD",
+  "average edge length, CV"
+ ],
+ "T5": [
+  "metric",
+  "mean",
+  "total variance",
+  "between variance",
+  "within variance",
+  "between (%)",
+  "within (%)",
+  "ICC",
+  "95% CI"
+ ],
+ "T6": [
+  "metric",
+  "R2",
+  "adj. R2",
+  "F",
+  "HDI country mean, B",
+  "HDI country mean, beta",
+  "HDI country mean, p",
+  "HDI within country, B",
+  "HDI within country, beta",
+  "HDI within country, p",
+  "population density, B",
+  "population density, beta",
+  "population density, p"
+ ],
+ "built_up": [
+  "metric",
+  "R2",
+  "adj. R2",
+  "F",
+  "HDI country mean, B",
+  "HDI country mean, beta",
+  "HDI country mean, p",
+  "HDI within country, B",
+  "HDI within country, beta",
+  "HDI within country, p",
+  "population density, B",
+  "population density, beta",
+  "population density, p"
+ ],
+ "T7": [
+  "metric",
+  "predictor",
+  "positive",
+  "negative",
+  "not significant",
+  "adjusted (%)",
+  "median",
+  "range"
+ ],
+ "T8": [
+  "metric",
+  "tier",
+  "mean local R2",
+  "HDI country mean",
+  "HDI within country",
+  "population density"
+ ],
+ "T9": [
+  "metric",
+  "OLS R2",
+  "GWR R2",
+  "multilevel R2",
+  "OLS AICc",
+  "GWR AICc",
+  "multilevel AICc",
+  "bandwidth"
+ ],
+ "T10": [
+  "group",
+  "countries",
+  "H / M / L",
+  "ID",
+  "AEL",
+  "DE",
+  "NR",
+  "HDI",
+  "PD"
+ ]
+}

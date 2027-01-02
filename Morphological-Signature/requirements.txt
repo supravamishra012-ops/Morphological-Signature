@@ -1,0 +1,11 @@
+osmnx==2.2.0
+city2graph==1.2.1
+geopandas
+rasterio
+scipy
+pandas
+openpyxl
+statsmodels
+mgwr
+esda
+libpysal
